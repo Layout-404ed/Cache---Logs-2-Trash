@@ -16,9 +16,10 @@ This project **will not be recieving updates** as I made it real quick to save t
 
 ## How to Use
 
-* **Download** the executable binary "`Cache-&-Logs-2-Trash`" in `releases`
+* **Download** the `.zip` "`Cache-And-Logs-2-Trash.zip`" in `releases`
+* **Extract** the `.zip` "`Cache-And-Logs-2-Trash.zip`"
 * **Run** the executable binary "``Cache-&-Logs-2-Trash``"
-* **Empty** Trash ("`/.Trash`") if you want!
+* **Empty** Trash ("`/.Trash`") if you want :>!
 
 ---
 
