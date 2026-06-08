@@ -19,6 +19,10 @@ This project **will not be recieving updates** as I made it real quick to save t
 * **Download** the `.zip` "`Cache-And-Logs-2-Trash.zip`" in `releases`
 * **Extract** the `.zip` "`Cache-And-Logs-2-Trash.zip`"
 * **Run** the executable binary "``Cache-&-Logs-2-Trash``"
+* **Input**
+    * 1 to clear Caches
+    * 2 to clear Logs
+    * 0 to close
 * **Empty** Trash ("`/.Trash`") if you want :>!
 
 ---
@@ -144,7 +148,7 @@ Colors should work properly in:
 
 * `macOS` `Terminal`
 * `VS Code` `Terminal`
-* May be modified by your theme tho (mine was).
+    * May be modified by your theme tho (mine was).
 * most modern `Terminal`s
 
 Some `Terminal`s may not fully support ANSI coloring.
